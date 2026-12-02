@@ -35,7 +35,7 @@ flowchart LR
 ```
 
 Install the harness next to the Restate SDKs it builds on, or use the
-[project template](https://github.com/restatedev/ai-examples/tree/main/harness/template), then start
+[project template](https://github.com/restatedev/ai-examples/tree/main/restate-harness/template), then start
 with one agent and one handler:
 
 ```sh
